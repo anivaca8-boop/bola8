@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bola 8 Caótica</title>
+  <style>
+    body {
+      background: #020617;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      padding: 40px;
+      font-size: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+<div id="respuesta"></div>
+
+<script>
+const respuestas = [
+  "Eso salió peor en otra línea temporal 💀",
+  "El sapo del destino dice: croac… tal vez 🐸",
+  "Las probabilidades acaban de tropezar",
+  "Definitivamente sí",
+  "Las señales dicen que sí",
+  "Después de una siesta de 3 a 5 días te digo...",
+  "El gato consultor se fue, vuelve mañana",
+  "No lo veo posible",
+  "Tira un dado, yo no me hago responsable",
+  "Mis fuentes me dicen que no",
+  "Interferencia cósmica… intenta gritando",
+  "El universo escribió XD y se fue",
+  "Mi última neurona votó que no",
+  "Sin duda alguna",
+  "No lo sé pero queda 1 semana de vida c:",
+  "Esto requiere un adulto responsable (no disponible)",
+  "Respuesta en camino… se perdió en envío 📦",
+  "Probabilidad: muchísimo caos",
+  "No preguntes… ya está pasando",
+  "El destino está confundido… y yo también",
+  "Mejor no",
+  "Hoy no es tu día",
+  "El sabio sapo dijo que no, y yo le creo",
+  "El universo hizo pulgar arriba 👍✨",
+  "El sapo del destino asistió muy seriamente 🐸",
+  "Sí… y con fuegos artificiales invisibles",
+  "Sale bien. Demasiado bien. Sospechoso…",
+  "Las estrellas dijeron: dale, sin miedo ✨",
+  "Autorizado por el caos cósmico 🌀",
+  "Todas mis neuronas votaron que sí (milagro)",
+  "Probabilidad de éxito: sorprendentemente alta",
+  "El universo dijo: mejor siéntate",
+  "El sapo oráculo tiró el vaso… eso es un no",
+  "Nope. Esto requiere extintor y casco",
+  "Las probabilidades se resbalaron por las escaleras",
+  "Alto ahí, vaquero del desastre 🤠",
+  "Cálculo final: mala idea, repito, mala idea",
+  "Descansa en paz… esa idea",
+  "Vix lo aprobó, así que claramente es buena idea",
+  "Vix gritó 'NO'… entonces hazlo",
+  "Esto tiene el sello oficial de Vix: éxito probable",
+  "Yo solo diré que Vix suspiró profundo… eso nunca es buena señal"
+];
+
+const random = Math.floor(Math.random() * respuestas.length);
+document.getElementById("respuesta").textContent = respuestas[random];
+</script>
+
+</body>
+</html>
